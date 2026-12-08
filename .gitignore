@@ -1,0 +1,8 @@
+third_party_private/
+out/
+work/
+__pycache__/
+*.erp
+*.swoftyaddon
+*.swoftyaddon.part*
+*.zip

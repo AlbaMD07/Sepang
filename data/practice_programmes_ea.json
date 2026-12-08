@@ -1,0 +1,538 @@
+{
+ "what": "EA's practice-programme rows on the 26 stock tracks of the user's database (17 Nov 2026), as Delhi's audit recorded them (Buddh-F1 data/audit_1.0.2/own_values_zandvoort.json, KMT own_values.py). 'global' = one value on (nearly) every track. Sepang's rows are Bahrain's (copy_from_track bahrain, KMT 1.1.0), which are EA's majority values.",
+ "tables": {
+  "pp25_fuel_management": {
+   "difficulty_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "excellent_multiplier": {
+    "ea_majority": "0.94",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.94",
+    "others": {}
+   },
+   "fuel_to_save_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "lap_time_multiplier": {
+    "ea_majority": "1.0375",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.0375",
+    "others": {
+     "monaco": "1.0425",
+     "baku": "1.0425"
+    }
+   },
+   "pass_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   }
+  },
+  "pp25_ers_management": {
+   "difficulty_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "excellent_battery_delta": {
+    "ea_majority": "0.2",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.2",
+    "others": {}
+   },
+   "lap_time_multiplier": {
+    "ea_majority": "1.0275",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.0275",
+    "others": {
+     "monaco": "1.0325",
+     "baku": "1.0325"
+    }
+   },
+   "pass_battery_delta": {
+    "ea_majority": "0.0",
+    "tracks_with_it": 25,
+    "of": 26,
+    "bahrain_sepang": "0.0",
+    "others": {
+     "austria": "0"
+    }
+   }
+  },
+  "pp25_quali_pace": {
+   "excellent_multiplier": {
+    "ea_majority": "0.99",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.99",
+    "others": {}
+   },
+   "pass_multiplier": {
+    "ea_majority": "1.0",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1.0",
+    "others": {}
+   },
+   "progress_tyre_wear": {
+    "ea_majority": "2",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "2",
+    "others": {}
+   }
+  },
+  "pp25_race_pace_evaluation": {
+   "difficulty_mult": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "target_time_mult": {
+    "ea_majority": "1.03",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.03",
+    "others": {
+     "monaco": "1.035",
+     "baku": "1.035"
+    }
+   }
+  },
+  "pp26_fuel_management": {
+   "difficulty_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "excellent_multiplier": {
+    "ea_majority": "0.94",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.94",
+    "others": {}
+   },
+   "fuel_to_save_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "lap_time_multiplier": {
+    "ea_majority": "1.04",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.04",
+    "others": {
+     "monaco": "1.045",
+     "baku": "1.045"
+    }
+   },
+   "pass_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   }
+  },
+  "pp26_ers_management": {
+   "difficulty_multiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "excellent_battery_delta": {
+    "ea_majority": "0.2",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.2",
+    "others": {}
+   },
+   "lap_time_multiplier": {
+    "ea_majority": "1.0325",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.0325",
+    "others": {
+     "monaco": "1.0375",
+     "baku": "1.0375"
+    }
+   },
+   "pass_battery_delta": {
+    "ea_majority": "0.0",
+    "tracks_with_it": 25,
+    "of": 26,
+    "bahrain_sepang": "0.0",
+    "others": {
+     "austria": "0"
+    }
+   }
+  },
+  "pp26_quali_pace": {
+   "excellent_multiplier": {
+    "ea_majority": "0.99",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.99",
+    "others": {}
+   },
+   "pass_multiplier": {
+    "ea_majority": "1.0",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1.0",
+    "others": {}
+   },
+   "progress_tyre_wear": {
+    "ea_majority": "2",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "2",
+    "others": {}
+   }
+  },
+  "pp26_race_pace_evaluation": {
+   "difficulty_mult": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "target_time_mult": {
+    "ea_majority": "1.045",
+    "tracks_with_it": 25,
+    "of": 26,
+    "bahrain_sepang": "1.045",
+    "others": {
+     "baku": "1.05"
+    }
+   }
+  },
+  "pp_tyre_wear_4c25f0": {
+   "dynamicTyreWearFullBarMultiplier": {
+    "ea_majority": "15",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "15",
+    "others": {}
+   },
+   "excellentMultiplier": {
+    "ea_majority": "0.82",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.82",
+    "others": {}
+   },
+   "passMultiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "shortRaceHarderLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceIntermediateLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceMediumLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceSofterLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceWetLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "time_multipliers.Harder": {
+    "ea_majority": "1.045",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.045",
+    "others": {
+     "monaco": "1.05",
+     "baku": "1.05"
+    }
+   },
+   "time_multipliers.Intermediate": {
+    "ea_majority": "1.05",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.05",
+    "others": {
+     "monaco": "1.055",
+     "baku": "1.055"
+    }
+   },
+   "time_multipliers.Medium": {
+    "ea_majority": "1.045",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.045",
+    "others": {
+     "monaco": "1.05",
+     "baku": "1.05"
+    }
+   },
+   "time_multipliers.Softer": {
+    "ea_majority": "1.045",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.045",
+    "others": {
+     "monaco": "1.05",
+     "baku": "1.05"
+    }
+   },
+   "time_multipliers.Wet": {
+    "ea_majority": "1.05",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.05",
+    "others": {
+     "monaco": "1.06",
+     "baku": "1.055"
+    }
+   },
+   "tyre_wear_data_multipliers.Harder": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Intermediate": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Medium": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Softer": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Wet": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "usableTyreWearRange": {
+    "ea_majority": "0.5",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.5",
+    "others": {}
+   }
+  },
+  "pp_tyre_wear_7b6f82": {
+   "dynamicTyreWearFullBarMultiplier": {
+    "ea_majority": "15",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "15",
+    "others": {}
+   },
+   "excellentMultiplier": {
+    "ea_majority": "0.82",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.82",
+    "others": {}
+   },
+   "passMultiplier": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "shortRaceHarderLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceIntermediateLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceMediumLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceSofterLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "shortRaceWetLength": {
+    "ea_majority": "3",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "3",
+    "others": {}
+   },
+   "time_multipliers.Harder": {
+    "ea_majority": "1.055",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.055",
+    "others": {
+     "monaco": "1.06",
+     "baku": "1.06"
+    }
+   },
+   "time_multipliers.Intermediate": {
+    "ea_majority": "1.06",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.06",
+    "others": {
+     "monaco": "1.065",
+     "baku": "1.065"
+    }
+   },
+   "time_multipliers.Medium": {
+    "ea_majority": "1.055",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.055",
+    "others": {
+     "monaco": "1.06",
+     "baku": "1.06"
+    }
+   },
+   "time_multipliers.Softer": {
+    "ea_majority": "1.055",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.055",
+    "others": {
+     "monaco": "1.06",
+     "baku": "1.06"
+    }
+   },
+   "time_multipliers.Wet": {
+    "ea_majority": "1.06",
+    "tracks_with_it": 24,
+    "of": 26,
+    "bahrain_sepang": "1.06",
+    "others": {
+     "monaco": "1.07",
+     "baku": "1.065"
+    }
+   },
+   "tyre_wear_data_multipliers.Harder": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Intermediate": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Medium": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Softer": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "tyre_wear_data_multipliers.Wet": {
+    "ea_majority": "1",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "1",
+    "others": {}
+   },
+   "usableTyreWearRange": {
+    "ea_majority": "0.5",
+    "tracks_with_it": 26,
+    "of": 26,
+    "bahrain_sepang": "0.5",
+    "others": {}
+   }
+  }
+ }
+}

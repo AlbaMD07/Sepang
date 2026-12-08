@@ -1,0 +1,11 @@
+{
+ "anchor_step": 0.625,
+ "physics_lap_s": 81.755,
+ "ea_median_ratio": 1.1723,
+ "target_lap_s": 95.841,
+ "lap_before_s": 94.052,
+ "factor": 1.024023,
+ "lap_after_s": 95.841,
+ "records": 101448,
+ "route_m": 5471.1
+}

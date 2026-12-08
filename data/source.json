@@ -1,0 +1,10 @@
+{
+ "base": {
+  "file": "Sepang - 1.1.5 KMT.swoftyaddon",
+  "what": "KMT's Sepang 1.1.5 Swofty addon (kmt.sepang; Pajko's track with KMT's fixes, ../kuwait-f1-mod/docs/reviews/SEPANG.md)",
+  "bytes": 1096621172,
+  "sha256": "48ce4350c40733feb3ec498f5f7ef3bf75f5be3a8a0ba908af3758d5b533b493",
+  "bahrain24.erp_sha256": "a3bddedc49c569452b8990034ec6b89090def5a595cda14fb98411c0b5918776",
+  "received": "2026-12-08, from the user (Google Drive)"
+ }
+}
