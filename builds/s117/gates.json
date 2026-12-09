@@ -1,0 +1,10 @@
+{
+ "level inside EA p10-p90 at every step": true,
+ "difficulty 60 at EA's median (+-0.5%)": true,
+ "braking within 5% of EA's at every step": true,
+ "slider / records = 1": true,
+ "ai.pace not FAIL": true,
+ "only the world changed; the layer and the programme added": true,
+ "the world lists the track_data layer": true,
+ "every corner's slowest AI point within its gates (+-60 m)": true
+}

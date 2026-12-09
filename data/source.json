@@ -6,5 +6,18 @@
   "sha256": "48ce4350c40733feb3ec498f5f7ef3bf75f5be3a8a0ba908af3758d5b533b493",
   "bahrain24.erp_sha256": "a3bddedc49c569452b8990034ec6b89090def5a595cda14fb98411c0b5918776",
   "received": "2026-12-08, from the user (Google Drive)"
+ },
+ "game_files": {
+  "file": "Dubai_game_files.zip",
+  "what": "the user's game-files collection (Dubai's tools/collect/COLLECT_FOR_DUBAI.bat)",
+  "sha256": "9a4cf336e3a2e17d936ee45eda1e0a30873c1ca297ac6ec8e136c1307862ef5c",
+  "received": "2026-12-09, from the user (Google Drive)",
+  "used": {
+   "batch2/2025_asset_groups/environment_package/tracks/bahrain/wep/bahrain_common.erp": {
+    "bytes": 155287355,
+    "sha256": "5cfb15e9dec10530a5f7d4342ba341b4f38cd90e92f93ab15bbcc6f6130c5d90",
+    "for": "bahrain.taprogram and bahrain-track_data.layer, the templates of 1.1.7's"
+   }
+  }
  }
 }

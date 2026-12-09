@@ -4,3 +4,4 @@
 |---|---|---|---|---|
 | (base) | KMT 1.1.5: the pit entry | `Sepang - 1.1.5 KMT.swoftyaddon` | `48ce4350c40733feb3ec498f5f7ef3bf75f5be3a8a0ba908af3758d5b533b493` | the user's; track file `a3bddedc…` = KMT's recorded 1.1.5 |
 | s116 | does the AI match the other tracks, and are the practice targets fair? (`s116/NOTES.md`) | `Sepang - 1.1.6 KMT_PRIVATE.swoftyaddon` | `543e2956fda22c894f26a2581f50f575ba1c6ebdec59ffa1e465f184d165964f` | delivered 8 Dec 2026; to test in game |
+| s117 | does Track Acclimatisation run on Sepang's own corners? (`s117/NOTES.md`) | `Sepang - 1.1.7 KMT_PRIVATE.swoftyaddon` | `e7af2833c3b8734071eefaf03591ac91baecae0aa5bfa1af0e4a7909557ce13b` | delivered 9 Dec 2026; to test in game (1.1.6 + the programme only) |

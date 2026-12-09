@@ -30,20 +30,23 @@ tracks. That is ~1.8 s a lap at difficulty 60.
 1.1.6 puts the AI, and with it the slider, at EA's level at every step: the targets follow.
 To confirm in game: the targets in 1.1.6 against the same programme on another track at the same difficulty.
 
-## 3. Track acclimatisation: Sepang has none of its own (not fixed yet)
+## 3. Track acclimatisation: Sepang's own from 1.1.7
 
-| | EA's Bahrain | KMT, Dubai, Aragón, Watkins Glen | Sepang (Pajko) |
-|---|---|---|---|
-| `track_data` layer (`GeneralTrackData` → `trackAcclimatisation`) | yes | yes | **no** (51 layers in `bahrain24_common.wep`; none is `track_data`) |
-| `practice_programs/track_acclimatisation/<code>.taprogram` | yes (15 corners) | yes, laid on the track's own corners (KMT `route7.taprogram`) | **no** |
+| | EA's Bahrain | KMT, Dubai, Aragón, Watkins Glen | Sepang 1.1.5–1.1.6 (Pajko) | Sepang 1.1.7 |
+|---|---|---|---|---|
+| `track_data` layer (`GeneralTrackData` → `trackAcclimatisation`) | yes | yes | **no** (51 layers in `bahrain24_common.wep`) | `sepang-track_data.layer`, after `sepang-ai.layer` |
+| `practice_programs/track_acclimatisation/<name>.taprogram` | yes (15 corners, 34 gates) | yes, on the track's own corners (KMT `route7.taprogram`) | **no** | `kmt_sepang.taprogram`, 15 corners, 38 gates |
 
-So no programme ties Track Acclimatisation's corner gates to Sepang's corners. What the game does with a world that has
-no `GeneralTrackData` (hides the programme, or falls back to another track's) is not known here; the user's view of
-it in 1.1.6 will tell.
+Built by `tools/sepang/taprogram.py` from Bahrain's own two files (`wep/bahrain_common.erp` in the user's
+`Dubai_game_files.zip`), checked by `tools/sepang/ta_check.py`. The corners and gates are in `builds/s117/NOTES.md` §3.
 
-**To fix (1.1.7):** KMT's `route7.taprogram` re-fills Bahrain's programme with the track's corners (two gates per
-corner, three for long ones, the UI marker at the apex), and a `track_data` layer like Bahrain's points to it. Both
-start from Bahrain's own files: `wep/bahrain_common.erp` (its `track_data` layer and
-`game_package/practice_programs/track_acclimatisation/bahrain.taprogram`). They are in the user's game-files
-collection (`Dubai_game_files.zip`, from Dubai's `tools/collect/COLLECT_FOR_DUBAI.bat`), which is not in this
-container. Sepang's corners come from its own AI line (15 corners, as the manifest's `numberOfCorners`).
+## 4. How EA lays a programme out (measured on Bahrain's)
+
+- `CornerData` holds `practice_programmes_25` and `_26`, the same corners in each.
+- A corner's `Apex` gates sit at `Position progressDelta` = fraction of the trackspace `main` line from its knot 0
+  (the timing line). Bahrain's gates fall on its corners by this reading and by no other.
+- The pattern: one gate ~100 m before the apex (turn-in), one at the apex (peak curvature), one 60–100 m after (exit);
+  two where the next corner is close; Speed minimum 0.75, optimum 0.90 (0.85 at T1's apex).
+- `UIMarker Position x, y` is the apex on the track map: the trackspace knots' bounding square ×1.02, x from z and y
+  from x (KMT `route7`; fits Bahrain's markers to ~3% of the map).
+- `DRSActivationSettings/MarkerParameters` holds one `offset_N` per DRS (`_25`) or overtake (`_26`) zone.

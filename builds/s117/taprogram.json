@@ -1,0 +1,307 @@
+{
+ "line_m": 5548.8,
+ "programme": "eaid://game_package/practice_programs/track_acclimatisation/kmt_sepang.taprogram",
+ "layer": "eaid://environment_package/tracks/sepang/wep/sepang-track_data.layer",
+ "world": "eaid://environment_package/tracks/bahrain24/wep/bahrain24_common.wep",
+ "corners": [
+  {
+   "name": "T1",
+   "side": "R",
+   "a": 595,
+   "b": 755,
+   "apex": 672.0,
+   "turn_in": 596.0,
+   "turn_out": 746.0,
+   "long": true,
+   "peak_R": 35.9,
+   "gates_m": [
+    576.0,
+    672.0
+   ],
+   "ui": [
+    0.5178,
+    0.0103
+   ]
+  },
+  {
+   "name": "T2",
+   "side": "L",
+   "a": 755,
+   "b": 858,
+   "apex": 796.0,
+   "turn_in": 758.0,
+   "turn_out": 852.0,
+   "long": false,
+   "peak_R": 26.5,
+   "gates_m": [
+    728.0,
+    796.0
+   ],
+   "ui": [
+    0.5001,
+    0.0971
+   ]
+  },
+  {
+   "name": "T3",
+   "side": "R",
+   "a": 858,
+   "b": 1218,
+   "apex": 1030.0,
+   "turn_in": 868.0,
+   "turn_out": 1212.0,
+   "long": true,
+   "peak_R": 137.4,
+   "gates_m": [
+    848.0,
+    1030.0,
+    1232.0
+   ],
+   "ui": [
+    0.3168,
+    0.0609
+   ]
+  },
+  {
+   "name": "T4",
+   "side": "R",
+   "a": 1565,
+   "b": 1648,
+   "apex": 1604.0,
+   "turn_in": 1566.0,
+   "turn_out": 1646.0,
+   "long": false,
+   "peak_R": 30.5,
+   "gates_m": [
+    1536.0,
+    1604.0,
+    1676.0
+   ],
+   "ui": [
+    0.1031,
+    0.4746
+   ]
+  },
+  {
+   "name": "T5",
+   "side": "L",
+   "a": 1830,
+   "b": 2112,
+   "apex": 1974.0,
+   "turn_in": 1830.0,
+   "turn_out": 2108.0,
+   "long": true,
+   "peak_R": 117.7,
+   "gates_m": [
+    1810.0,
+    1974.0,
+    2128.0
+   ],
+   "ui": [
+    0.3738,
+    0.5917
+   ]
+  },
+  {
+   "name": "T6",
+   "side": "R",
+   "a": 2112,
+   "b": 2308,
+   "apex": 2208.0,
+   "turn_in": 2116.0,
+   "turn_out": 2308.0,
+   "long": true,
+   "peak_R": 99.0,
+   "gates_m": [
+    2208.0,
+    2328.0
+   ],
+   "ui": [
+    0.305,
+    0.7661
+   ]
+  },
+  {
+   "name": "T7",
+   "side": "R",
+   "a": 2552,
+   "b": 2628,
+   "apex": 2588.0,
+   "turn_in": 2552.0,
+   "turn_out": 2628.0,
+   "long": false,
+   "peak_R": 44.8,
+   "gates_m": [
+    2522.0,
+    2588.0,
+    2658.0
+   ],
+   "ui": [
+    0.5244,
+    0.9895
+   ]
+  },
+  {
+   "name": "T8",
+   "side": "R",
+   "a": 2672,
+   "b": 2738,
+   "apex": 2698.0,
+   "turn_in": 2672.0,
+   "turn_out": 2736.0,
+   "long": false,
+   "peak_R": 47.6,
+   "gates_m": [
+    2698.0,
+    2766.0
+   ],
+   "ui": [
+    0.6075,
+    0.9515
+   ]
+  },
+  {
+   "name": "T9",
+   "side": "L",
+   "a": 3150,
+   "b": 3232,
+   "apex": 3186.0,
+   "turn_in": 3150.0,
+   "turn_out": 3230.0,
+   "long": false,
+   "peak_R": 23.5,
+   "gates_m": [
+    3120.0,
+    3186.0,
+    3260.0
+   ],
+   "ui": [
+    0.6605,
+    0.5488
+   ]
+  },
+  {
+   "name": "T10",
+   "side": "R",
+   "a": 3262,
+   "b": 3362,
+   "apex": 3312.0,
+   "turn_in": 3262.0,
+   "turn_out": 3362.0,
+   "long": false,
+   "peak_R": 79.0,
+   "gates_m": [
+    3312.0,
+    3392.0
+   ],
+   "ui": [
+    0.7269,
+    0.6266
+   ]
+  },
+  {
+   "name": "T11",
+   "side": "R",
+   "a": 3500,
+   "b": 3598,
+   "apex": 3544.0,
+   "turn_in": 3500.0,
+   "turn_out": 3594.0,
+   "long": false,
+   "peak_R": 42.0,
+   "gates_m": [
+    3470.0,
+    3544.0,
+    3624.0
+   ],
+   "ui": [
+    0.8985,
+    0.5749
+   ]
+  },
+  {
+   "name": "T12",
+   "side": "L",
+   "a": 3822,
+   "b": 3934,
+   "apex": 3872.0,
+   "turn_in": 3822.0,
+   "turn_out": 3930.0,
+   "long": false,
+   "peak_R": 68.0,
+   "gates_m": [
+    3792.0,
+    3872.0
+   ],
+   "ui": [
+    0.7395,
+    0.3529
+   ]
+  },
+  {
+   "name": "T13",
+   "side": "R",
+   "a": 3968,
+   "b": 4192,
+   "apex": 4092.0,
+   "turn_in": 3968.0,
+   "turn_out": 4192.0,
+   "long": true,
+   "peak_R": 109.3,
+   "gates_m": [
+    3948.0,
+    4092.0
+   ],
+   "ui": [
+    0.7792,
+    0.1769
+   ]
+  },
+  {
+   "name": "T14",
+   "side": "R",
+   "a": 4192,
+   "b": 4290,
+   "apex": 4236.0,
+   "turn_in": 4192.0,
+   "turn_out": 4288.0,
+   "long": false,
+   "peak_R": 37.1,
+   "gates_m": [
+    4162.0,
+    4236.0,
+    4318.0
+   ],
+   "ui": [
+    0.6955,
+    0.1051
+   ]
+  },
+  {
+   "name": "T15",
+   "side": "L",
+   "a": 5096,
+   "b": 5252,
+   "apex": 5172.0,
+   "turn_in": 5098.0,
+   "turn_out": 5246.0,
+   "long": true,
+   "peak_R": 35.5,
+   "gates_m": [
+    5078.0,
+    5172.0,
+    5266.0
+   ],
+   "ui": [
+    0.5206,
+    0.8568
+   ]
+  }
+ ],
+ "gates": 38,
+ "bahrain_gates": 34,
+ "drs_markers": {
+  "practice_programmes_25": 2,
+  "practice_programmes_26": 4
+ }
+}
