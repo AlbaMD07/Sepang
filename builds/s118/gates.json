@@ -1,0 +1,11 @@
+{
+ "level inside EA p10-p90 at every step": true,
+ "difficulty 60 at EA's median (+-0.5%)": true,
+ "braking within 5% of EA's at every step": true,
+ "slider / records = 1": true,
+ "ai.pace not FAIL": true,
+ "every brake line inside a corner (EA)": true,
+ "only the AI spline and the pit blocks changed": true,
+ "no pit block speeds up between the hairpin and the corner's end": true,
+ "the pit limiter zone and the main blocks unchanged": true
+}

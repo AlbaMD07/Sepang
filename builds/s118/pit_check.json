@@ -1,0 +1,32 @@
+{
+ "changed_types": [
+  "AISplineData",
+  "VPTimes"
+ ],
+ "n_changed": 48,
+ "only_expected": true,
+ "all_lines_in_corners": true,
+ "lines": {
+  "0": true,
+  "10": true,
+  "15": true,
+  "20": true,
+  "30": true,
+  "40": true,
+  "50": true,
+  "60": true,
+  "65": true,
+  "70": true,
+  "80": true,
+  "90": true,
+  "95": true,
+  "100": true,
+  "908": true,
+  "909": true,
+  "910": true,
+  "911": true
+ },
+ "no_surge": true,
+ "rise_hairpin_to_corner_end_kph": 17.6,
+ "rest_unchanged": true
+}

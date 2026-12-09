@@ -1,0 +1,532 @@
+{
+ "corner": {
+  "id": 12,
+  "start": {
+   "gate": 342,
+   "pit_s": 135.5
+  },
+  "end": {
+   "gate": 368,
+   "pit_s": 394.0
+  },
+  "holds": {
+   "908": 174.2,
+   "909": 304.1
+  },
+  "turn_deg_total": -185.4
+ },
+ "brake_lines_in_a_corner_before": {
+  "0": true,
+  "10": true,
+  "15": true,
+  "20": true,
+  "30": true,
+  "40": true,
+  "50": true,
+  "60": true,
+  "65": true,
+  "70": true,
+  "80": true,
+  "90": true,
+  "95": true,
+  "100": true,
+  "908": false,
+  "909": false,
+  "910": true,
+  "911": true
+ },
+ "brake_lines_in_a_corner_after": {
+  "0": true,
+  "10": true,
+  "15": true,
+  "20": true,
+  "30": true,
+  "40": true,
+  "50": true,
+  "60": true,
+  "65": true,
+  "70": true,
+  "80": true,
+  "90": true,
+  "95": true,
+  "100": true,
+  "908": true,
+  "909": true,
+  "910": true,
+  "911": true
+ },
+ "pit_block_m": 1397.0,
+ "records": 50724,
+ "teams": {
+  "f1_2025_vehicle_package/mclaren": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2025_vehicle_package/ferrari": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.79
+   ]
+  },
+  "f1_2025_vehicle_package/fom_car": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.2,
+    45.64
+   ]
+  },
+  "f1_2025_vehicle_package/force_india": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2025_vehicle_package/haas": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2025_vehicle_package/lotus": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2025_vehicle_package/mercedes": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.8
+   ]
+  },
+  "f1_2025_vehicle_package/myteam_ferrari": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.8
+   ]
+  },
+  "f1_2025_vehicle_package/myteam_honda": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.8
+   ]
+  },
+  "f1_2025_vehicle_package/myteam_mercedes": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.8
+   ]
+  },
+  "f1_2025_vehicle_package/myteam_renault": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.8
+   ]
+  },
+  "f1_2025_vehicle_package/redbull": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.8
+   ]
+  },
+  "f1_2025_vehicle_package/sauber": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.83
+   ]
+  },
+  "f1_2025_vehicle_package/toro_rosso": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2025_vehicle_package/williams": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2024_story_vehicle_package/ferrari": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2024_story_vehicle_package/force_india": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.82
+   ]
+  },
+  "f1_2024_story_vehicle_package/haas": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.82
+   ]
+  },
+  "f1_2024_story_vehicle_package/konnersport": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2024_story_vehicle_package/lotus": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.83
+   ]
+  },
+  "f1_2024_story_vehicle_package/mclaren": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.83
+   ]
+  },
+  "f1_2024_story_vehicle_package/mercedes": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2024_story_vehicle_package/redbull": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.82
+   ]
+  },
+  "f1_2024_story_vehicle_package/sauber": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.4,
+    45.84
+   ]
+  },
+  "f1_2024_story_vehicle_package/toro_rosso": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.83
+   ]
+  },
+  "f1_2024_story_vehicle_package/williams": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.83
+   ]
+  },
+  "f1_2025_world_vehicle_package/world_car": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.39,
+    45.83
+   ]
+  },
+  "f1_2026_vehicle_package/ferrari": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.8
+   ]
+  },
+  "f1_2026_vehicle_package/fom_car": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.2,
+    45.64
+   ]
+  },
+  "f1_2026_vehicle_package/force_india": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/gm_cadillac": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.82
+   ]
+  },
+  "f1_2026_vehicle_package/haas": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/lotus": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/mclaren": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.36,
+    45.8
+   ]
+  },
+  "f1_2026_vehicle_package/mercedes": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.8
+   ]
+  },
+  "f1_2026_vehicle_package/myteam_audi": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/myteam_ferrari": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/myteam_honda": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/myteam_mercedes": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/myteam_redbull_ford": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/redbull": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/sauber": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.38,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/toro_rosso": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f1_2026_vehicle_package/williams": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.37,
+    45.81
+   ]
+  },
+  "f2_2024_vehicle_package/f2_car": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.47,
+    45.9
+   ]
+  },
+  "f2_2025_vehicle_package/f2_car": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.47,
+    45.91
+   ]
+  },
+  "f2_2026_vehicle_package/f2_car": {
+   "bend_peak_kph_old_new": [
+    162,
+    107
+   ],
+   "pit_s_old_new": [
+    44.47,
+    45.91
+   ]
+  }
+ }
+}
