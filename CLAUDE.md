@@ -35,3 +35,5 @@ Glen). The sibling repositories are checked out next to this one.
 - **Every lesson learned is documented** in `docs/LESSONS_SEPANG.md`, in the same commit as its fix.
 - Every shipped build: its sha256 recorded in the repo (`builds/README.md`), and its base track file kept. Never
   delete the user's source files without asking. No model identifiers in commits.
+
+- **The fleet playbook and gates (9 Dec 2026).** At the start of a session read `../Dubai-Autodrome/docs/PLAYBOOK.md` §0–§3 and §6 (§0: working on a budget; §7: the rulings where lessons conflict; §8.3: symptom → first suspect). Before every zip run `../Dubai-Autodrome/tools/gates/trackgates.py` with this track's config (`tools/gates/README.md` there; copy `configs/watkins_glen.json`). Both are on Dubai-Autodrome's branch `claude/epic-mccarthy-q4tedp` until merged.
