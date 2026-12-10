@@ -165,7 +165,7 @@ def main(src, dst, outj):
                 q = k - sel[0]
                 vo0, vo1 = V[j, k], V[j, k + 1]
                 af, _ = capacity(car, vo0, kh[q], 0.0, 0.0, 0.0, True)
-                eff = max(0.0, (vo1 * vo1 - vo0 * vo0) / (2 * ds)) / max(af, 1e-3)    # the record's own effort
+                eff = min(1.0, max(0.0, (vo1 * vo1 - vo0 * vo0) / (2 * ds)) / max(af, 1e-3))  # its effort, at most the car's
                 in_zone = k < zend
                 ab, vmax = capacity(car, v[k], kh[q + 1], grade[q], kv[q], cin[q], not in_zone)
                 nxt = math.sqrt(max(v[k] ** 2 + 2 * eff * max(ab, 0.0) * ds, 1.0))
