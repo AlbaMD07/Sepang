@@ -1,0 +1,10 @@
+{
+ "only the map changed": true,
+ "TGA is the texture's image (BC7 error as EA's: p99 <= 10)": true,
+ "G kept": true,
+ "A = max(R,105)": true,
+ "profile as EA's (bins within 30)": true,
+ "under the line >= 240": true,
+ "off the line <= 15": true,
+ "lap rubbered >= 90%": true
+}

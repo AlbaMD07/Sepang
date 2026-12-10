@@ -92,10 +92,10 @@ def feel(ss, y, sec):
     return out
 
 
-def drawn_minus_collision(erp, Q, y):
+def drawn_minus_collision(erp, Q, y, terrain="sepang_terrain"):
     """Drawn road (top render triangle within 0.3 m of the collision) minus collision, under each route point."""
     tname = next(r.name for r in erp.resources if r.type == "TerrainRes" and
-                 r.name.endswith("sepang_terrain.idf?context=render"))
+                 r.name.endswith(terrain + ".idf?context=render"))
     m = mesh_from_erp(erp, tname.split(".idf")[0])
     tris = []
     for k in range(len(m.res.materials)):

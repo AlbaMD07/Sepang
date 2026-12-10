@@ -1,0 +1,276 @@
+{
+ "changed": [
+  "eaid://environment_package/tracks/sepang/terrain/textures/ast_trackinfo_a_01_inf.tif.image",
+  "eaid://environment_package/tracks/sepang/tod/sepang_trackinfo.trackinfotex"
+ ],
+ "tex_vs_tga_p99_p999_max": [
+  7,
+  14,
+  55
+ ],
+ "bahrain": {
+  "fast": [
+   255.0,
+   255.0,
+   249.0,
+   163.0,
+   87.0,
+   37.0,
+   5.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "slow": [
+   255.0,
+   255.0,
+   255.0,
+   234.0,
+   143.0,
+   75.0,
+   16.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "on_line_mean": 254.1,
+  "off_line_mean": 6.7,
+  "lap_rubbered": 1.0
+ },
+ "sepang_1.1.10": {
+  "fast": [
+   118.0,
+   126.0,
+   123.0,
+   98.0,
+   78.0,
+   60.0,
+   50.0,
+   36.0,
+   19.0,
+   0.0
+  ],
+  "slow": [
+   146.0,
+   161.5,
+   178.0,
+   177.0,
+   131.0,
+   103.0,
+   66.0,
+   42.0,
+   115.0,
+   231.0
+  ],
+  "on_line_mean": 122.8,
+  "off_line_mean": 78.4,
+  "lap_rubbered": 0.389
+ },
+ "sepang_1.1.11": {
+  "fast": [
+   255.0,
+   254.0,
+   248.0,
+   165.0,
+   89.0,
+   40.0,
+   8.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "slow": [
+   255.0,
+   255.0,
+   254.0,
+   227.0,
+   143.0,
+   80.0,
+   21.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "on_line_mean": 252.7,
+  "off_line_mean": 0.0,
+  "lap_rubbered": 1.0
+ },
+ "max_bin_deviation": 7.0,
+ "drawn_vs_collision_report_only": {
+  "points": 13593,
+  "found": 13593,
+  "abs_mm_p50": 0.0,
+  "abs_mm_p99": 31.3,
+  "abs_mm_max": 76.2,
+  "over_20mm": 1106,
+  "over_50mm": 3,
+  "worst": [
+   {
+    "s": 2078.0,
+    "lane": 0.9,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 76.2
+   },
+   {
+    "s": 3222.0,
+    "lane": -0.45,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 54.2
+   },
+   {
+    "s": 3226.0,
+    "lane": -0.45,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 51.7
+   },
+   {
+    "s": 3860.0,
+    "lane": -0.9,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 48.5
+   },
+   {
+    "s": 2780.0,
+    "lane": -0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 48.3
+   },
+   {
+    "s": 3916.0,
+    "lane": -0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 47.2
+   },
+   {
+    "s": 2046.0,
+    "lane": -0.45,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 45.7
+   },
+   {
+    "s": 2044.0,
+    "lane": -0.45,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 43.7
+   },
+   {
+    "s": 1144.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 43.5
+   },
+   {
+    "s": 2066.0,
+    "lane": 0.45,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 43.1
+   },
+   {
+    "s": 3222.0,
+    "lane": 0.0,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 42.6
+   },
+   {
+    "s": 2046.0,
+    "lane": 0.0,
+    "surface": "SDT+",
+    "drawn_minus_collision_mm": 42.4
+   }
+  ]
+ },
+ "drawn_vs_collision_bahrain": {
+  "points": 12871,
+  "found": 12871,
+  "abs_mm_p50": 0.0,
+  "abs_mm_p99": 66.0,
+  "abs_mm_max": 116.7,
+  "over_20mm": 5468,
+  "over_50mm": 664,
+  "worst": [
+   {
+    "s": 2772.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 116.7
+   },
+   {
+    "s": 2796.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 114.1
+   },
+   {
+    "s": 2774.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 109.0
+   },
+   {
+    "s": 2746.0,
+    "lane": -0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 107.2
+   },
+   {
+    "s": 2792.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 105.9
+   },
+   {
+    "s": 2794.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 104.9
+   },
+   {
+    "s": 2798.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 102.5
+   },
+   {
+    "s": 2800.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 100.1
+   },
+   {
+    "s": 2790.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 98.1
+   },
+   {
+    "s": 810.0,
+    "lane": -0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 95.3
+   },
+   {
+    "s": 2788.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 95.0
+   },
+   {
+    "s": 2786.0,
+    "lane": 0.9,
+    "surface": "RMBL",
+    "drawn_minus_collision_mm": 92.2
+   }
+  ]
+ },
+ "gates": {
+  "only the map changed": true,
+  "TGA is the texture's image (BC7 error as EA's: p99 <= 10)": true,
+  "G kept": true,
+  "A = max(R,105)": true,
+  "profile as EA's (bins within 30)": true,
+  "under the line >= 240": true,
+  "off the line <= 15": true,
+  "lap rubbered >= 90%": true
+ },
+ "pass": true
+}

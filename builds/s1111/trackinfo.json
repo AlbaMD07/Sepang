@@ -1,0 +1,10 @@
+{
+ "triangles": 19770,
+ "samples": 8755783,
+ "texels_covered": 0.9202,
+ "lap_m": 5471.2,
+ "R_mean_old": 96.6,
+ "R_mean_new": 65.8,
+ "G_kept": true,
+ "A_rule": "max(R,105)"
+}
