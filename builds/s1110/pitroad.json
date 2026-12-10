@@ -1,0 +1,108 @@
+{
+ "constants": {
+  "SIGMA_M": 2.0,
+  "GROW_M": 1.5,
+  "SNAP_M": 0.02,
+  "LONG_M": 8.0,
+  "RAMP_S": 3.0,
+  "JOIN_M": 1.0,
+  "LANE_M": 25.0,
+  "CELL": 0.25
+ },
+ "race_limits_sign": {
+  "sign": 1.0,
+  "kerb_centroids_inside_limits": {
+   "1.0": 0.7080617212641307,
+   "-1.0": 0.8657067414803201
+  }
+ },
+ "zone": {
+  "collision_triangles": 2172,
+  "area_m2": 15106.0
+ },
+ "profile": {
+  "pit_s_from": 249.0,
+  "pit_s_to": 1143.0,
+  "LONG_M": 8.0,
+  "max_station_shift_mm": 87.4
+ },
+ "raster": {
+  "cells": [
+   3556.0,
+   544.0
+  ],
+  "road_cells": 241647,
+  "delta_mm": {
+   "max_abs": 117.2,
+   "p99_abs": 46.9,
+   "rms": 12.3
+  }
+ },
+ "collision": {
+  "cells_changed": 55,
+  "vertices_moved": 3062,
+  "pdt_to_sdt": 2062,
+  "slot": {
+   "reassigned": 26,
+   "renamed": 10,
+   "free_slot": 0
+  },
+  "snapped_outside_zone": 1193,
+  "feathered": 1087,
+  "check": {
+   "pdt_left_in_zone": 0,
+   "ids_changed_outside_zone": 0,
+   "max_xz_change": 0.0,
+   "max_y_change_m": 0.1031
+  }
+ },
+ "render": {
+  "vertices_moved": 10566,
+  "max_move_mm": 99.2,
+  "gore_triangles": 22,
+  "triangles_to_pitlane_material": 1472,
+  "ranges": 2732,
+  "pitlane_material": {
+   "me_roughTintColour": {
+    "was": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "now": [
+     0.65,
+     0.65,
+     0.65
+    ]
+   },
+   "me_smoothTintColour": {
+    "was": [
+     0.9071,
+     0.9071,
+     0.9071
+    ],
+    "now": [
+     0.65,
+     0.65,
+     0.65
+    ]
+   },
+   "me_tarmacWSMScale": {
+    "was": [
+     0.3
+    ],
+    "now": [
+     0.5
+    ]
+   },
+   "me_wetWSMScale": {
+    "was": [
+     0.025
+    ],
+    "now": [
+     0.03
+    ]
+   }
+  }
+ }
+}

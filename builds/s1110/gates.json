@@ -1,0 +1,11 @@
+{
+ "only the collision, the terrain mesh and sep_pitlane_a changed": true,
+ "pit road all SDT+ (no PDT+), as Bahrain": true,
+ "pit lane: road shape's load within Bahrain's pit lane (max, p95)": true,
+ "entry and exit roads: within Bahrain's exit road (max, p95)": true,
+ "short bumps no worse than 1.1.9 anywhere": true,
+ "race track under the AI line unchanged": true,
+ "drawn road follows the collision (offset kept: p99 <= 1 cm, max <= 2 cm)": true,
+ "no step at the road's edges (ground <= 2 cm; no wall foot left > 3 cm above the road)": true,
+ "terrain mesh structurally sound": true
+}

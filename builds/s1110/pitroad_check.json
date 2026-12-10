@@ -1,0 +1,115 @@
+{
+ "changed": {
+  "types": [
+   "GfxBufferRes",
+   "GfxMaterialRes",
+   "TRN~",
+   "TerrainRes"
+  ],
+  "n": 6,
+  "materials": [
+   "sep_pitlane_a.material"
+  ]
+ },
+ "only_expected": true,
+ "feel": {
+  "bahrain": {
+   "pit lane": {
+    "kph": 80,
+    "load_max_g": 0.15,
+    "load_p95_g": 0.056,
+    "load_rms_g": 0.026,
+    "bumps_under_2m_std_mm": 0.94
+   },
+   "exit road": {
+    "kph": 100,
+    "load_max_g": 0.397,
+    "load_p95_g": 0.251,
+    "load_rms_g": 0.089,
+    "bumps_under_2m_std_mm": 2.04
+   }
+  },
+  "1.1.9": {
+   "entry road": {
+    "kph": 100,
+    "load_max_g": 1.113,
+    "load_p95_g": 0.481,
+    "load_rms_g": 0.219,
+    "bumps_under_2m_std_mm": 4.96
+   },
+   "pit lane": {
+    "kph": 80,
+    "load_max_g": 0.325,
+    "load_p95_g": 0.13,
+    "load_rms_g": 0.056,
+    "bumps_under_2m_std_mm": 1.92
+   },
+   "exit road": {
+    "kph": 100,
+    "load_max_g": 0.259,
+    "load_p95_g": 0.062,
+    "load_rms_g": 0.038,
+    "bumps_under_2m_std_mm": 0.85
+   }
+  },
+  "1.1.10": {
+   "entry road": {
+    "kph": 100,
+    "load_max_g": 0.34,
+    "load_p95_g": 0.206,
+    "load_rms_g": 0.093,
+    "bumps_under_2m_std_mm": 2.22
+   },
+   "pit lane": {
+    "kph": 80,
+    "load_max_g": 0.109,
+    "load_p95_g": 0.038,
+    "load_rms_g": 0.018,
+    "bumps_under_2m_std_mm": 0.63
+   },
+   "exit road": {
+    "kph": 100,
+    "load_max_g": 0.095,
+    "load_p95_g": 0.041,
+    "load_rms_g": 0.02,
+    "bumps_under_2m_std_mm": 0.46
+   }
+  }
+ },
+ "surface_on_pit_road": {
+  "1.1.9": {
+   "-": 1,
+   "PDT+": 1628,
+   "SDT+": 158
+  },
+  "1.1.10": {
+   "-": 1,
+   "SDT+": 1786
+  }
+ },
+ "race_line_unchanged": {
+  "max_height_change_mm": 0.0,
+  "surfaces_changed": 0
+ },
+ "drawn_minus_collision": {
+  "points": 1771,
+  "1.1.9_mean_mm": 5.1,
+  "1.1.10_mean_mm": 5.0,
+  "change_max_mm": 14.1,
+  "change_p99_mm": 6.8
+ },
+ "edge_step_change_max_mm": 3.5,
+ "wall_foot_gap_max_mm": 0.0,
+ "mesh_check_errors": [],
+ "gates": {
+  "only the collision, the terrain mesh and sep_pitlane_a changed": true,
+  "pit road all SDT+ (no PDT+), as Bahrain": true,
+  "pit lane: road shape's load within Bahrain's pit lane (max, p95)": true,
+  "entry and exit roads: within Bahrain's exit road (max, p95)": true,
+  "short bumps no worse than 1.1.9 anywhere": true,
+  "race track under the AI line unchanged": true,
+  "drawn road follows the collision (offset kept: p99 <= 1 cm, max <= 2 cm)": true,
+  "no step at the road's edges (ground <= 2 cm; no wall foot left > 3 cm above the road)": true,
+  "terrain mesh structurally sound": true
+ }
+}
