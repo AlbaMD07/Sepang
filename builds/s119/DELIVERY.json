@@ -1,0 +1,29 @@
+{
+ "file": "Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon",
+ "bytes": 1097220837,
+ "sha256": "bf74f66fb5e13b42c920c4a5836d2ea6dfb87b177bc84c3890d2ae0768b2f4db",
+ "entries": 117,
+ "bahrain24.erp_sha256": "9cb9faad7ebcf9cdff2426cf70cfcddbf4a6a8224a735e2e8b0806f326bd1dbf",
+ "manifest_sha256": "acf954ea35a4a70f38f4e2cb278011a707181336aa19f46d21f21a4f99e42360",
+ "parts": [
+  {
+   "name": "Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon.part0",
+   "bytes": 419430400,
+   "sha256": "f33b4840c6e2290ae156bbd153e3cbf24f1e40fb0e99af5f9f9ed39ca5b20cb4"
+  },
+  {
+   "name": "Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon.part1",
+   "bytes": 419430400,
+   "sha256": "9f22b3dbe110aaad3cb01b1f2a3defdcddb8c8dcc93e3be5fa5e5c081adf8411"
+  },
+  {
+   "name": "Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon.part2",
+   "bytes": 258360037,
+   "sha256": "e7799c5cb2a797e4306e568eed7cdc8afa2ff225af05029e03d2b50ffc711b90"
+  }
+ ],
+ "windows": [
+  "copy /b \"Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon.part0\" + \"Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon.part1\" + \"Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon.part2\" \"Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon\"",
+  "certutil -hashfile \"Sepang - 1.1.9 KMT_PRIVATE.swoftyaddon\" SHA256"
+ ]
+}

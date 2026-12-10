@@ -1,0 +1,21 @@
+{
+ "track_file_changed_types": [
+  "VPTimes"
+ ],
+ "n_changed": 47,
+ "manifest_changed": [
+  "activation.track_overrides.12.value",
+  "activation.track_overrides.15.value",
+  "activation.track_overrides.18.value",
+  "activation.track_overrides.21.value",
+  "activation.track_overrides.24.value",
+  "activation.track_overrides.27.value",
+  "activation.track_overrides.29.value",
+  "activation.track_overrides.9.value",
+  "version"
+ ],
+ "only_expected": true,
+ "slower_only_in_zone": true,
+ "braking_unchanged": true,
+ "largest_drop_kph": 22.7
+}

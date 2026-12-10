@@ -1,0 +1,24 @@
+{
+ "status": "PASS",
+ "records": 49536,
+ "worst_braking_of_limit": 1.171,
+ "worst_accel_beyond_ms2": 2.48,
+ "records_braking_over_warn": 0,
+ "records_accel_over_warn": 0,
+ "where": {
+  "braking": [
+   "f1_2025_vehicle_package/mercedes/mercedes.vp_times",
+   1483
+  ],
+  "accel": [
+   "f1_2025_vehicle_package/mercedes/mercedes.vp_times",
+   829
+  ]
+ },
+ "marks": {
+  "brake_warn": 1.3,
+  "brake_fail": 1.6,
+  "acc_warn": 4.0,
+  "acc_fail": 8.0
+ }
+}
